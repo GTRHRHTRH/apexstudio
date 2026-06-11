@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ApexStudio — Design Graphique Pro</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="logo">APEX<span>STUDIO</span></div>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Tarifs</a></li>
+      <li><a href="#login">Connexion</a></li>
+    </ul>
+    <!-- Remplace TON_SERVER_DISCORD par le lien invite de ton serveur -->
+    <a href="https://discord.gg/TON_SERVER_DISCORD" target="_blank" class="btn-discord">
+      🎮 Rejoindre Discord
+    </a>
+    <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="grid-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ DESIGN GRAPHIQUE PRO ✦</div>
+      <h1>Élève ton identité<br><span class="glow-text">visuelle</span> au sommet.</h1>
+      <p>Bannières, photos de profil, logos — des créations qui marquent les esprits et dominent le digital.</p>
+      <div class="hero-btns">
+        <a href="#pricing" class="btn-primary">Voir les offres</a>
+        <a href="#services" class="btn-outline">Nos services</a>
+      </div>
+    </div>
+    <!-- Particules animées -->
+    <div class="particles" id="particles"></div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section" id="services">
+    <h2 class="section-title">Nos Services</h2>
+    <p class="section-sub">Tout ce dont tu as besoin pour une présence visuelle parfaite</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🖼️</div>
+        <h3>Bannières</h3>
+        <p>Bannières Twitch, YouTube, Twitter & Discord. Design unique, format sur-mesure adapté à chaque plateforme.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">👤</div>
+        <h3>Photo de Profil</h3>
+        <p>Avatar stylisé, illustration personnalisée ou retouche photo professionnelle. Démarque-toi en un coup d'œil.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">⬡</div>
+        <h3>Logos</h3>
+        <p>Logo vectoriel original livré en PNG, SVG & PSD. Identité de marque complète pour ton projet ou ta chaîne.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="section section-dark" id="pricing">
+    <h2 class="section-title">Abonnements</h2>
+    <p class="section-sub">Choisis la formule qui correspond à tes besoins</p>
+    <div class="pricing-grid">
+
+      <!-- STARTER -->
+      <div class="plan-card">
+        <div class="plan-name">STARTER</div>
+        <div class="plan-price"><sup>€</sup>9<sub>/mois</sub></div>
+        <ul class="plan-features">
+          <li>1 bannière / mois</li>
+          <li>1 photo de profil</li>
+          <li>Délai 5 jours ouvrés</li>
+          <li>1 révision incluse</li>
+          <li>Support via Discord</li>
+        </ul>
+        <a href="#login" class="btn-plan">Choisir Starter</a>
+      </div>
+
+      <!-- PRO (featured) -->
+      <div class="plan-card featured">
+        <div class="plan-badge">⚡ POPULAIRE</div>
+        <div class="plan-name">PRO</div>
+        <div class="plan-price"><sup>€</sup>24<sub>/mois</sub></div>
+        <ul class="plan-features">
+          <li>3 bannières / mois</li>
+          <li>2 photos de profil</li>
+          <li>1 logo inclus</li>
+          <li>Délai 48h</li>
+          <li>3 révisions incluses</li>
+          <li>Support prioritaire</li>
+        </ul>
+        <a href="#login" class="btn-plan btn-plan-featured">Choisir Pro</a>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="plan-card">
+        <div class="plan-name">PREMIUM</div>
+        <div class="plan-price"><sup>€</sup>49<sub>/mois</sub></div>
+        <ul class="plan-features">
+          <li>Bannières illimitées</li>
+          <li>Photos de profil illimitées</li>
+          <li>Logos illimités</li>
+          <li>Délai 24h garanti</li>
+          <li>Révisions illimitées</li>
+          <li>Fichiers sources (PSD/AI)</li>
+          <li>Manager dédié</li>
+        </ul>
+        <a href="#login" class="btn-plan">Choisir Premium</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== CONNEXION DISCORD ========== -->
+  <section class="section" id="login">
+    <h2 class="section-title">Connexion</h2>
+    <p class="section-sub">Accède à ton espace client via Discord</p>
+    <div class="login-card">
+      <p class="login-desc">
+        Connecte-toi avec ton compte Discord pour accéder à tes commandes, suivre tes créations et contacter le studio directement.
+      </p>
+      <!--
+        IMPORTANT : Pour activer la vraie connexion Discord OAuth2 :
+        1. Va sur https://discord.com/developers/applications
+        2. Crée une application, copie le CLIENT_ID
+        3. Dans "OAuth2 > Redirects", ajoute ton URL (ex: http://localhost/callback)
+        4. Remplace TON_CLIENT_ID et TON_REDIRECT_URI ci-dessous
+      -->
+      <a
+        href="https://discord.com/oauth2/authorize?client_id=TON_CLIENT_ID&redirect_uri=TON_REDIRECT_URI&response_type=code&scope=identify+email"
+        class="discord-btn"
+        id="discord-login"
+      >
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+          <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.032.055a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/>
+        </svg>
+        Se connecter avec Discord
+      </a>
+      <p class="login-terms">En te connectant, tu acceptes nos conditions d'utilisation</p>
+
+      <!-- Zone affichée si connecté (gérée par main.js) -->
+      <div id="user-profile" class="user-profile hidden"></div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-logo">APEX<span>STUDIO</span></div>
+    <p>© 2025 ApexStudio — Tous droits réservés</p>
+    <p>Design Graphique Pro · Bannières · Photos de profil · Logos</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
